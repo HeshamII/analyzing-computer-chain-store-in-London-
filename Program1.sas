@@ -154,7 +154,7 @@ ods graphics on;
  proc sgplot data=SC_Final;
   title 'AVG Distance Travelled By Customers To Diffrent Stores';
   yaxis label="AVG Distance Between Customers and Stores";
-  vbar Store_Postcode/ response=distance 
+  vbar Store_Postcode/ response=distance stat=mean
   datalabel dataskin=matte
            baselineattrs=(thickness=0)
            fillattrs=(color=lightblue);
